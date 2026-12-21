@@ -1,0 +1,2 @@
+﻿split,n_samples,mean_inference_ms,p95_inference_ms,inference_fps,measurement_scope
+Test,1093,0.1574129002215479,0.1983999987714924,6352.71949498782,SVM prediction on precomputed features

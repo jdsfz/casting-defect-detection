@@ -1,0 +1,15 @@
+# 원본·전처리 이미지 (용량)
+data/
+runs/data_clean/
+runs/data_split/
+
+# 모델 가중치
+*.pt
+*.joblib
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# 재생성 가능한 특징 CSV (GitHub 100MB 제한)
+runs/*_features.csv

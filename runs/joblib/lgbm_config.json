@@ -1,0 +1,69 @@
+{
+  "model_type": "LightGBM",
+  "feature_selection_model": "LightGBM",
+  "selection_metric": "cv_acc",
+  "selection_cv_score": 0.9972537474263504,
+  "cv": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 0
+  },
+  "ablation_results": "lgbm_feature_ablation.csv",
+  "best_feature_combo": [
+    "brightness",
+    "lbp"
+  ],
+  "selected_feature_columns": [
+    "brightness_0",
+    "brightness_1",
+    "brightness_2",
+    "brightness_3",
+    "brightness_4",
+    "brightness_5",
+    "brightness_6",
+    "brightness_7",
+    "brightness_8",
+    "brightness_9",
+    "brightness_10",
+    "brightness_11",
+    "brightness_12",
+    "brightness_13",
+    "brightness_14",
+    "brightness_15",
+    "brightness_16",
+    "brightness_17",
+    "brightness_18",
+    "brightness_19",
+    "brightness_20",
+    "brightness_21",
+    "brightness_22",
+    "brightness_23",
+    "brightness_mean",
+    "brightness_std_list",
+    "lbp_0",
+    "lbp_1",
+    "lbp_2",
+    "lbp_3",
+    "lbp_4",
+    "lbp_5",
+    "lbp_6",
+    "lbp_7",
+    "lbp_8",
+    "lbp_9"
+  ],
+  "n_features": 36,
+  "n_train": 5098,
+  "label_map": {
+    "OK": 0,
+    "DEF": 1
+  },
+  "model_params": {
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "random_state": 0,
+    "class_weight": "balanced",
+    "verbosity": -1,
+    "n_jobs": 1
+  }
+}

@@ -1,0 +1,2 @@
+﻿model,split,images,accuracy,balanced_accuracy,def_precision,def_recall,def_f1,tn,fp,fn,tp,review_count,ok_threshold,ng_threshold,cpu_total_seconds,cpu_fps,passes_targets
+resnet18,val,1093,0.9963403476669717,0.9962485241220242,0.9968354430379747,0.9968354430379747,0.9968354430379747,459,2,2,630,3,0.8082624673843384,0.9582624673843384,10.883234099994297,100.4297059088872,True

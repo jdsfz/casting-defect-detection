@@ -1,0 +1,2 @@
+﻿split,n_samples,accuracy,precision_def,recall_def,f1_def,balanced_accuracy,TN,FP,FN,TP
+Validation,1093,0.9972552607502287,1.0,0.995253164556962,0.9976209357652657,0.997626582278481,461,0,3,629

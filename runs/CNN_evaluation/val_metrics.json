@@ -1,0 +1,9 @@
+{
+  "evaluation_split": "val",
+  "image_count": 1093,
+  "accuracy": 0.9844464775846294,
+  "capture_recall": 1.0,
+  "ng_precision": 0.9513677811550152,
+  "review_rate": 0.16468435498627632,
+  "missed_defects": 0
+}

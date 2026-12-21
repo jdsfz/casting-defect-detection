@@ -1,0 +1,2 @@
+﻿split,data_count,accuracy,precision_DEF,recall_DEF,f1_DEF,balanced_accuracy,TN,FP,FN,TP
+val,1093,0.9981701738334858,1.0,0.9968354430379747,0.9984152139461173,0.9984177215189873,461,0,2,630

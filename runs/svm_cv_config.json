@@ -1,0 +1,48 @@
+{
+  "model": "SVM_RBF",
+  "train_features_csv": "runs\\train_features.csv",
+  "train_status_csv": "runs\\train_status.csv",
+  "label_map": {
+    "OK": 0,
+    "DEF": 1
+  },
+  "n_train": 5098,
+  "cv": {
+    "type": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 0
+  },
+  "feature_sets": {
+    "brightness": 26,
+    "lbp": 10,
+    "sobel": 5,
+    "hog": 1764,
+    "brightness+lbp": 36,
+    "brightness+sobel": 31,
+    "brightness+hog": 1790,
+    "lbp+sobel": 15,
+    "lbp+hog": 1774,
+    "sobel+hog": 1769,
+    "brightness+lbp+sobel": 41,
+    "brightness+lbp+hog": 1800,
+    "brightness+sobel+hog": 1795,
+    "lbp+sobel+hog": 1779,
+    "brightness+lbp+sobel+hog": 1805
+  },
+  "pipeline": {
+    "scale": "StandardScaler per training fold",
+    "estimator": "SVC",
+    "kernel": "rbf",
+    "C": 1.0,
+    "gamma": "scale"
+  },
+  "metrics": [
+    "accuracy",
+    "precision_def",
+    "recall_def",
+    "f1_def",
+    "balanced_accuracy"
+  ],
+  "warning": "Train CV only; Val/Test validation and image-level leakage checks remain pending."
+}

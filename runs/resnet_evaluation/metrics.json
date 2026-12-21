@@ -1,0 +1,43 @@
+{
+  "selected_model": {
+    "stage": "finetune",
+    "epoch": 7,
+    "val_metrics_at_0_5": {
+      "loss": 0.02680258680916688,
+      "accuracy": 0.9963403476669717,
+      "recall_def": 0.9968354430379747,
+      "f1_def": 0.9968354430379747
+    }
+  },
+  "validation": {
+    "model": "resnet18",
+    "split": "val",
+    "images": 1093,
+    "accuracy": 0.9963403476669717,
+    "balanced_accuracy": 0.9962485241220242,
+    "def_precision": 0.9968354430379747,
+    "def_recall": 0.9968354430379747,
+    "def_f1": 0.9968354430379747,
+    "tn": 459,
+    "fp": 2,
+    "fn": 2,
+    "tp": 630,
+    "review_count": 3,
+    "ok_threshold": 0.8082624673843384,
+    "ng_threshold": 0.9582624673843384,
+    "cpu_total_seconds": 10.883234099994297,
+    "cpu_fps": 100.4297059088872,
+    "passes_targets": true
+  },
+  "targets": {
+    "def_recall": 0.99,
+    "def_f1": 0.97,
+    "cpu_fps": 25.0
+  },
+  "limitations": [
+    "기존 전처리 목표 밝기는 최종 분할 전 원본 Train 표본에서 계산되었습니다.",
+    "기존 분할은 근사 중복 그룹 기준이 아닙니다.",
+    "CPU FPS는 Validation 이미지 읽기, 정규화, 1장 추론을 포함한 값입니다.",
+    "과거 Test 결과는 코드를 삭제해도 다시 미공개 결과가 되지 않습니다."
+  ]
+}
